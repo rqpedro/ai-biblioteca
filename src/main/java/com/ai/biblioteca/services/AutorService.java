@@ -65,6 +65,7 @@ public class AutorService {
     }
 
     private void copyDtoToEntity(AutorDTO dto, Autor entity) {
+        entity.setId(dto.getId());
         entity.setNome(dto.getNome());
         entity.setNacionalidade(dto.getNacionalidade());
     }
